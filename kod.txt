@@ -14,6 +14,7 @@ console.log(a*b)
     /* Birden fazla satırdan oluşan yorumlar için bu güzel.
     Lorem ipsum dolor sit amet, consectetur adipisicing elit.  */
     document.getElementById("gununTarihi").innerHTML = Date();
+    //Tek satırlık bir not.
     
     function isimGoster()
 {
